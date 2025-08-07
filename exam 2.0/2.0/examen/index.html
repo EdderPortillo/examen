@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Evaluación CRUD Firebase</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Examen 3er Parcial <br /><span>Desarrollo Web - 3ro Informática</span></h1>
+
+    <form id="userForm">
+      <input type="text" name="nombre" placeholder="Nombre" required />
+      <input type="email" name="correo" placeholder="Correo" required />
+      <input type="number" name="edad" placeholder="Edad" required />
+      <input type="number" name="promedio" placeholder="Promedio" step="0.01" required />
+      
+      
+      <button type="submit">Guardar</button>
+      <button type="submit">Cancelar</button>
+    </form>
+    
+    <table>
+      <thead>
+        <tr>
+          <th>Nombre</th>
+          <th>Correo</th>
+          <th>Edad</th>
+          <th>Promedio</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody id="usuariosTabla"></tbody>
+    </table>
+    
+    
+   
+    </section>
+  </main>
+
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/10.5.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.5.0/firebase-firestore-compat.js"></script>
+
+  <!-- Script principal -->
+  <script src="app.js"></script>
+</body>
+</html>
